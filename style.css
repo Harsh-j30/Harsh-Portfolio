@@ -658,6 +658,10 @@ footer {
     font-size: 1.3rem; /* Adjusted footer font size */
     box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
 }
+.contact-info span {
+  margin-right: 35px;
+}
+
 
 /* Horizontal Rule Styling */
 hr {
